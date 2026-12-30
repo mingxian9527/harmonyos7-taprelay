@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "TapRelay：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "TapRelay 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "TapRelay",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
